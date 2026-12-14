@@ -1,0 +1,62 @@
+{
+ "history_1 reference_A_machine_band_sinusoid block_delay_0.030_us": {
+  "count": 425000,
+  "admitted": 425000,
+  "near_edges": 0
+ },
+ "history_1 reference_A_machine_band_sinusoid block_delay_1.030_us": {
+  "count": 425000,
+  "admitted": 425000,
+  "near_edges": 2
+ },
+ "history_1 reference_A_machine_band_sinusoid block_delay_26.030_us": {
+  "count": 425000,
+  "admitted": 425000,
+  "near_edges": 52
+ },
+ "history_1 reference_B_bounded_source block_delay_0.030_us": {
+  "count": 425000,
+  "admitted": 0,
+  "near_edges": 0
+ },
+ "history_1 reference_B_bounded_source block_delay_1.030_us": {
+  "count": 425000,
+  "admitted": 0,
+  "near_edges": 0
+ },
+ "history_1 reference_B_bounded_source block_delay_26.030_us": {
+  "count": 425000,
+  "admitted": 0,
+  "near_edges": 0
+ },
+ "history_2 reference_A_machine_band_sinusoid block_delay_0.030_us": {
+  "count": 402000,
+  "admitted": 402000,
+  "near_edges": 0
+ },
+ "history_2 reference_A_machine_band_sinusoid block_delay_1.030_us": {
+  "count": 402000,
+  "admitted": 402000,
+  "near_edges": 1
+ },
+ "history_2 reference_A_machine_band_sinusoid block_delay_26.030_us": {
+  "count": 402000,
+  "admitted": 402000,
+  "near_edges": 26
+ },
+ "history_2 reference_B_bounded_source block_delay_0.030_us": {
+  "count": 402000,
+  "admitted": 301999,
+  "near_edges": 0
+ },
+ "history_2 reference_B_bounded_source block_delay_1.030_us": {
+  "count": 402000,
+  "admitted": 301999,
+  "near_edges": 0
+ },
+ "history_2 reference_B_bounded_source block_delay_26.030_us": {
+  "count": 402000,
+  "admitted": 301999,
+  "near_edges": 0
+ }
+}

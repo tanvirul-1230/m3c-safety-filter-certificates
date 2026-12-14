@@ -1,0 +1,11 @@
+data/** -text
+*.i64 binary
+*.py text eol=lf
+*.md text eol=lf
+SHA256SUMS text eol=lf
+expected_output.txt text eol=lf
+requirements.txt text eol=lf
+LICENSE text eol=lf
+LICENSE-DATA text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

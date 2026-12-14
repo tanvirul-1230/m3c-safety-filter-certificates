@@ -1,0 +1,77 @@
+== data digests
+  13 data files match SHA256SUMS
+== check_receiver
+rows: 81576 = 206 x 3 x 2 x 6 x 11; normals: 204 (+2 register rows +-e5/0.30)
+inclusion, trim 0.9, W = 0.06501733: least slack 189948499/6250000000000000 = 3.039176e-08; equal to stored 189948499/6250000000000000: True
+inclusion, trim 0.9, design budget W = 0.060442: least slack 1.998326e-03 > 0
+excess contraction, U = 0.948141, q = 0.998002: margin at t = U 1.150171e-07, at t = 1 1.894711e-03; equal to stored margins: True
+largest homogeneous coefficient a = 998001671 x 1e-9 <= 0.998002: True
+trim family: constant and ramp caps recomputed for 713 recorded trims; all equal the stored exact caps
+  flat W = 0.000000: smallest trim 0.083844512; equal to stored: True
+  flat W = 0.010000: smallest trim 0.092132629; equal to stored: True
+  flat W = 0.035000: smallest trim 0.169714583; equal to stored: True
+  flat W = 0.057931: smallest trim 0.288394246; equal to stored: True
+  flat W = 0.060442: smallest trim 0.360446614; equal to stored: True
+  ramp W = 0.000000: smallest trim 0.084082251; equal to stored: True
+  ramp W = 0.010000: smallest trim 0.092370368; equal to stored: True
+  ramp W = 0.035000: smallest trim 0.169743923; equal to stored: True
+  ramp W = 0.057931: smallest trim 0.288444566; equal to stored: True
+  ramp W = 0.060442: smallest trim 0.361421563; equal to stored: True
+receiver: all checks passed
+== check_pickup
+piece ledger
+  30.0 deg, 2 cells: optimum 1.246620432 pu = printed rational; 2499 higher pieces all fail (rows ceiling, pre_zero), tiling to 1.30 complete; 2500 pieces examined; binding row(s) at optimum: ceiling
+  30.0 deg, 6 cells: optimum 1.246998428 pu = printed rational; 2482 higher pieces all fail (rows ceiling, pre_zero), tiling to 1.30 complete; 2483 pieces examined; binding row(s) at optimum: ceiling
+  28.5 deg, 2 cells: optimum 1.245517739 pu = printed rational; 2422 higher pieces all fail (rows ceiling, pre_zero), tiling to 1.30 complete; 2423 pieces examined; binding row(s) at optimum: ceiling
+  28.5 deg, 6 cells: optimum 1.245996870 pu = printed rational; 2401 higher pieces all fail (rows ceiling, pre_zero), tiling to 1.30 complete; 2402 pieces examined; binding row(s) at optimum: ceiling
+  31.0 deg, 2 cells: optimum 1.223825409 pu = printed rational; 4530 higher pieces all fail (rows panel, pre_zero), tiling to 1.30 complete; 4531 pieces examined; binding row(s) at optimum: none (piece end)
+  31.0 deg, 6 cells: optimum 1.223825409 pu = printed rational; 4530 higher pieces all fail (rows panel, pre_zero), tiling to 1.30 complete; 4531 pieces examined; binding row(s) at optimum: none (piece end)
+  31 deg winning gate slack 3393250184061/703687441776640000 (printed value equal: True); next piece pre_zero slack -187357189576899/11258999068426240000 (printed value equal: True)
+delivery age family
+  union of the three fault boxes, two cells: 2755809827443889/2251799813685248 = 1.223825409 pu (stored union equal)
+  28.5 deg, 2 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack ceiling 2.386e-02
+  28.5 deg, 6 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack ceiling 2.453e-02
+  30.0 deg, 2 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack pre_zero 1.457e-02
+  30.0 deg, 6 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack pre_zero 1.457e-02
+  31.0 deg, 2 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack pre_zero 2.058e-03
+  31.0 deg, 6 cells: ages 1000 to 27000 ns (209 grid ages), all seven slacks positive at 1.22 pu, increases with age: 0; smallest slack pre_zero 2.058e-03
+radius front
+  28.5 deg, 2 cells: rho_max = 28.2079073 x 1e-6 (printed 28.207907); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  28.5 deg, 2 cells: sigma_max = 0.0220895642 pu (printed 0.022089564); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  28.5 deg, 6 cells: rho_max = 46.5862738 x 1e-6 (printed 46.586274); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  28.5 deg, 6 cells: sigma_max = 0.0220895642 pu (printed 0.022089564); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  30.0 deg, 2 cells: rho_max = 37.3490249 x 1e-6 (printed 37.349025); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  30.0 deg, 2 cells: sigma_max = 0.0106337489 pu (printed 0.010633749); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  30.0 deg, 6 cells: rho_max = 37.3490249 x 1e-6 (printed 37.349025); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  30.0 deg, 6 cells: sigma_max = 0.0106337489 pu (printed 0.010633749); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  31.0 deg, 2 cells: rho_max = 30.5920186 x 1e-6 (printed 30.592019); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  31.0 deg, 2 cells: sigma_max = 0.00354973505 pu (printed 0.003549735); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  31.0 deg, 6 cells: rho_max = 30.5920186 x 1e-6 (printed 30.592019); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  31.0 deg, 6 cells: sigma_max = 0.00354973505 pu (printed 0.003549735); attained True; passing radius has all slacks >= 0, failing radius has a negative slack
+  supports per unit radius: phase <= 2.49917600548204, Clarke <= 2.04050132526022; covering a 0.0716 pu magnitude deviation needs radius >= 0.035089
+  largest healthy radius in any slice 4.659e-05 < 0.03509: no certified pickup covers that deviation
+pickup: all checks passed
+== check_tables
+dispatch event bounds
+  689 rows = 13 predictor inertia bins (2.4 to 3.6 s) x horizons 12 to 64; largest pivot bound 266, largest event bound 331 at (bin tenths, horizon) [('24', '64')]; three solves per period give at most 993 events
+reduced terminal cap
+  radius 0.097239093998 below the comparison invariant bound 0.097254058; slope 5.306235838201 (printed upward as 5.306235838202); factor 0.999; saturated first move sign -1 at horizon 36
+blocked converter
+  15 horizon rows: T* = 5000 s x log(floor / E) recomputed for the stack floor and the equal division floor; every value lies in its stored outward interval (largest relative gap 8.3e-16)
+    record summary history_1 reference_A_machine_band_sinusoid block_delay_0.030_us: 425000 of 425000 samples admitted
+    record summary history_1 reference_A_machine_band_sinusoid block_delay_1.030_us: 425000 of 425000 samples admitted
+    record summary history_1 reference_A_machine_band_sinusoid block_delay_26.030_us: 425000 of 425000 samples admitted
+    record summary history_1 reference_B_bounded_source block_delay_0.030_us: 0 of 425000 samples admitted
+    record summary history_1 reference_B_bounded_source block_delay_1.030_us: 0 of 425000 samples admitted
+    record summary history_1 reference_B_bounded_source block_delay_26.030_us: 0 of 425000 samples admitted
+    record summary history_2 reference_A_machine_band_sinusoid block_delay_0.030_us: 402000 of 402000 samples admitted
+    record summary history_2 reference_A_machine_band_sinusoid block_delay_1.030_us: 402000 of 402000 samples admitted
+    record summary history_2 reference_A_machine_band_sinusoid block_delay_26.030_us: 402000 of 402000 samples admitted
+    record summary history_2 reference_B_bounded_source block_delay_0.030_us: 301999 of 402000 samples admitted
+    record summary history_2 reference_B_bounded_source block_delay_1.030_us: 301999 of 402000 samples admitted
+    record summary history_2 reference_B_bounded_source block_delay_26.030_us: 301999 of 402000 samples admitted
+delivered words
+  gamma = 13/(2^53 - 13) = 1.443290e-15; eta = 14 v_max gamma/(1 - gamma) = 1.0919e-10 V for v_max = 5404 V (printed: below 1.2e-10 V): True
+  sampled check: largest observed summation error / (14 v_max gamma) = 0.162 (must be <= 1)
+tables: all checks passed
+== all checks passed
